@@ -3,8 +3,14 @@ repo: status
 user-agent: zoorix-status
 
 sites:
-  - name: Storefront script (CDN)
-    url: https://cdn.zoorix.com/path/to/widget.js   # the real script URL
+  - name: Storefront SDK
+    url: https://public.zoorix.com/sdk.min.js
+  - name: Sticky Add-to-Cart bar
+    url: https://satc-display-cloudflare.zoorix.com/core-bar.js
+  - name: Quick Add widget
+    url: https://quick-atc-widget-cloudflare.zoorix.com/quick-add.js
+  - name: Frontend utils
+    url: https://frontend-utils-cloudflare.zoorix.com/core-utils.js
   - name: App backend
     url: $ZOORIX_HEALTH_URL        # pulled from the repo secret
   - name: Admin app
@@ -15,7 +21,8 @@ sites:
     url: https://www.shopifystatus.com
 
 assignees:
-  - your-github-username
+  - ArielCabib
+  - ohadsc
 
 status-website:
   cname: status.zoorix.com
