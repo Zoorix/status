@@ -20,6 +20,8 @@ sites:
     method: POST
     expectedStatusCodes:
       - 400
+  - name: Bundle Kit app
+    url: https://admin.zoorix-bundle-kit.com/api/ping
   - name: Bundle Kit webhooks
     url: https://admin.zoorix-bundle-kit.com/webhooks/shop/update
     method: POST
