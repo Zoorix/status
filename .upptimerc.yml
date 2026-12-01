@@ -41,7 +41,10 @@ assignees:
 status-website:
   cname: status.zoorix.com
   name: Zoorix Status
-  logoUrl: https://zoorix.com/logo.png
+  # The zoorix.com header logo: a black mark on transparent. A white tile
+  # behind it keeps it visible on the dark-mode nav (#002b29).
+  logoUrl: https://cdn.prod.website-files.com/5fe1f56fbb105a626e9b7ec3/5fe1f56fbb105a9a949b7fd4_logo.png
+  css: "nav .logo img { background: #fff; padding: 4px; border-radius: 6px; box-sizing: content-box; }"
   introTitle: "Zoorix system status"
   introMessage: "Live status of Zoorix storefront widgets, admin, and integrations."
   navbar:
