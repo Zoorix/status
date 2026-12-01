@@ -11,12 +11,20 @@ sites:
     url: https://quick-atc-widget-cloudflare.zoorix.com/quick-add.js
   - name: Frontend utils
     url: https://frontend-utils-cloudflare.zoorix.com/core-utils.js
-  - name: App backend
-    url: $ZOORIX_HEALTH_URL        # pulled from the repo secret
-  - name: Admin app
-    url: https://app.zoorix.com
-  - name: Webhook receiver
-    url: $ZOORIX_WEBHOOK_HEALTH_URL
+  - name: Sticky ATC app
+    url: https://prod.zoorix-satc.com/api/ping
+  # Webhook routes only accept Shopify-signed POSTs: an unsigned POST getting
+  # 400 means the Worker is up and verifying signatures.
+  - name: Sticky ATC webhooks
+    url: https://prod.zoorix-satc.com/webhooks
+    method: POST
+    expectedStatusCodes:
+      - 400
+  - name: Bundle Kit webhooks
+    url: https://admin.zoorix-bundle-kit.com/webhooks/shop/update
+    method: POST
+    expectedStatusCodes:
+      - 400
   - name: Shopify (upstream)
     url: https://www.shopifystatus.com
 
