@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T05:46:27.272741+00:00",
+  "title": "Design System: Zoorix Status",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "White Ground",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Cool Rail",
+        "canonical": "#f6f8fb",
+        "tonalRamp": [
+          "#1d242f",
+          "#303f55",
+          "#3f587d",
+          "#4c71a8",
+          "#7692bc",
+          "#a3b3cc",
+          "#ccd4e0",
+          "#f0f2f5"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Zoorix Navy Ink",
+        "canonical": "#000a26",
+        "tonalRamp": [
+          "#0f1b3e",
+          "#122b73",
+          "#0d38af",
+          "#0342f2",
+          "#3e6ef4",
+          "#819eee",
+          "#bdcaf0",
+          "#eceff9"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Slate Text",
+        "canonical": "#373d4e",
+        "tonalRamp": [
+          "#22242a",
+          "#3a3e4b",
+          "#50586c",
+          "#66708f",
+          "#8991a9",
+          "#aeb3c1",
+          "#d2d4db",
+          "#f1f2f3"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#5d6478",
+        "tonalRamp": [
+          "#232529",
+          "#3c3f48",
+          "#545969",
+          "#6b738a",
+          "#8d93a5",
+          "#b1b4be",
+          "#d3d5d9",
+          "#f1f2f3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e6ee",
+        "tonalRamp": [
+          "#20242c",
+          "#363d4e",
+          "#4b5572",
+          "#5d6d98",
+          "#838faf",
+          "#aab2c5",
+          "#d0d3dc",
+          "#f1f2f4"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#c9cfdc",
+        "tonalRamp": [
+          "#21242b",
+          "#383e4d",
+          "#4d5870",
+          "#617194",
+          "#8692ac",
+          "#acb3c3",
+          "#d1d4dc",
+          "#f1f2f4"
+        ]
+      },
+      "control": {
+        "role": "primary",
+        "displayName": "Control Black",
+        "canonical": "#131111",
+        "tonalRamp": [
+          "#282525",
+          "#454040",
+          "#635a5a",
+          "#817474",
+          "#9e9494",
+          "#bbb5b5",
+          "#d8d5d5",
+          "#f3f2f2"
+        ]
+      },
+      "on-control": {
+        "role": "primary",
+        "displayName": "On Control",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "up": {
+        "role": "secondary",
+        "displayName": "Shopify Green",
+        "canonical": "#008060",
+        "tonalRamp": [
+          "#0f3e32",
+          "#12735b",
+          "#0daf87",
+          "#03f2b6",
+          "#3ef4c6",
+          "#81eed3",
+          "#bdf0e3",
+          "#ecf9f5"
+        ]
+      },
+      "up-soft": {
+        "role": "secondary",
+        "displayName": "Shopify Green Wash",
+        "canonical": "#d5ede4",
+        "tonalRamp": [
+          "#1d3029",
+          "#2f5647",
+          "#3e7f66",
+          "#4baa86",
+          "#75bda2",
+          "#a2cdbd",
+          "#cce0d9",
+          "#f0f5f3"
+        ]
+      },
+      "down": {
+        "role": "secondary",
+        "displayName": "Zoorix Red",
+        "canonical": "#ef3742",
+        "tonalRamp": [
+          "#3a1215",
+          "#6c191e",
+          "#a31922",
+          "#e01421",
+          "#e64c55",
+          "#e6898f",
+          "#ecc0c3",
+          "#f8eded"
+        ]
+      },
+      "down-text": {
+        "role": "secondary",
+        "displayName": "Zoorix Red Text",
+        "canonical": "#c11f2c",
+        "tonalRamp": [
+          "#371518",
+          "#661f25",
+          "#99242d",
+          "#d12432",
+          "#db5762",
+          "#df9097",
+          "#e9c4c7",
+          "#f7eeee"
+        ]
+      },
+      "down-soft": {
+        "role": "secondary",
+        "displayName": "Zoorix Red Wash",
+        "canonical": "#fde4e6",
+        "tonalRamp": [
+          "#3b1215",
+          "#6c181f",
+          "#a41924",
+          "#e21324",
+          "#e74b57",
+          "#e68990",
+          "#ecc0c4",
+          "#f8edee"
+        ]
+      },
+      "degraded": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "#f5a524",
+        "tonalRamp": [
+          "#3c2b11",
+          "#6f4d16",
+          "#a87015",
+          "#e8940d",
+          "#ecac46",
+          "#e9c386",
+          "#eedcbf",
+          "#f8f4ec"
+        ]
+      },
+      "degraded-text": {
+        "role": "secondary",
+        "displayName": "Signal Amber Text",
+        "canonical": "#9a5b00",
+        "tonalRamp": [
+          "#3e2b0f",
+          "#734b12",
+          "#af6d0d",
+          "#f29003",
+          "#f4aa3e",
+          "#eec181",
+          "#f0dbbd",
+          "#f9f3ec"
+        ]
+      },
+      "degraded-soft": {
+        "role": "secondary",
+        "displayName": "Signal Amber Wash",
+        "canonical": "#fdf0d9",
+        "tonalRamp": [
+          "#3b2c11",
+          "#6e4e16",
+          "#a77316",
+          "#e6980f",
+          "#ebb047",
+          "#e8c587",
+          "#edddbf",
+          "#f8f4ec"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Night Navy Ground",
+        "canonical": "#0a1023",
+        "tonalRamp": [
+          "#191f33",
+          "#27345d",
+          "#31478b",
+          "#3858bd",
+          "#677fcb",
+          "#9aa8d6",
+          "#c8cfe4",
+          "#eff0f6"
+        ],
+        "mode": "dark"
+      },
+      "rail-dark": {
+        "role": "neutral",
+        "displayName": "Night Rail",
+        "canonical": "#0f1831",
+        "tonalRamp": [
+          "#1a2033",
+          "#28365c",
+          "#334a89",
+          "#3b5cba",
+          "#6982c9",
+          "#9baad4",
+          "#c9d0e4",
+          "#eff1f6"
+        ],
+        "mode": "dark"
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Night Ink",
+        "canonical": "#f3f5fa",
+        "tonalRamp": [
+          "#1d2230",
+          "#2e3a56",
+          "#3d5080",
+          "#4965ac",
+          "#7489be",
+          "#a1aece",
+          "#ccd2e1",
+          "#f0f1f5"
+        ],
+        "mode": "dark"
+      },
+      "text-dark": {
+        "role": "neutral",
+        "displayName": "Night Text",
+        "canonical": "#c4cadb",
+        "tonalRamp": [
+          "#21242c",
+          "#363d4e",
+          "#4b5572",
+          "#5d6d97",
+          "#838eaf",
+          "#aab1c5",
+          "#d0d3dc",
+          "#f1f2f4"
+        ],
+        "mode": "dark"
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Night Muted",
+        "canonical": "#929ab0",
+        "tonalRamp": [
+          "#22242a",
+          "#3b3f4a",
+          "#51586b",
+          "#67718e",
+          "#8b92a7",
+          "#afb4c0",
+          "#d2d4da",
+          "#f1f2f3"
+        ],
+        "mode": "dark"
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#1e2945",
+        "tonalRamp": [
+          "#1d2230",
+          "#2f3a56",
+          "#3e507e",
+          "#4b66aa",
+          "#7589bd",
+          "#a2aecd",
+          "#ccd2e0",
+          "#f0f1f5"
+        ],
+        "mode": "dark"
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Night Strong Hairline",
+        "canonical": "#34405f",
+        "tonalRamp": [
+          "#1f232d",
+          "#343c51",
+          "#475476",
+          "#576b9d",
+          "#7e8db4",
+          "#a8b1c7",
+          "#cfd3de",
+          "#f0f1f4"
+        ],
+        "mode": "dark"
+      },
+      "up-dark": {
+        "role": "secondary",
+        "displayName": "Night Mint",
+        "canonical": "#3ddc97",
+        "tonalRamp": [
+          "#163728",
+          "#206447",
+          "#269666",
+          "#27ce85",
+          "#5ad8a1",
+          "#92ddbd",
+          "#c4e8d9",
+          "#eef7f3"
+        ],
+        "mode": "dark"
+      },
+      "up-soft-dark": {
+        "role": "secondary",
+        "displayName": "Night Mint Wash",
+        "canonical": "rgba(61, 220, 151, 0.16)",
+        "tonalRamp": [
+          "#163728",
+          "#206447",
+          "#269666",
+          "#27ce85",
+          "#5ad8a1",
+          "#92ddbd",
+          "#c4e8d9",
+          "#eef7f3"
+        ],
+        "mode": "dark"
+      },
+      "down-dark": {
+        "role": "secondary",
+        "displayName": "Night Red",
+        "canonical": "#ff5c66",
+        "tonalRamp": [
+          "#3e0f12",
+          "#731217",
+          "#af0d17",
+          "#f20311",
+          "#f43e49",
+          "#ee8188",
+          "#f0bdc0",
+          "#f9eced"
+        ],
+        "mode": "dark"
+      },
+      "down-text-dark": {
+        "role": "secondary",
+        "displayName": "Night Red Text",
+        "canonical": "#ff8a92",
+        "tonalRamp": [
+          "#3e0f12",
+          "#731218",
+          "#af0d19",
+          "#f20313",
+          "#f43e4b",
+          "#ee8189",
+          "#f0bdc0",
+          "#f9eced"
+        ],
+        "mode": "dark"
+      },
+      "down-soft-dark": {
+        "role": "secondary",
+        "displayName": "Night Red Wash",
+        "canonical": "rgba(255, 92, 102, 0.14)",
+        "tonalRamp": [
+          "#3e0f12",
+          "#731217",
+          "#af0d17",
+          "#f20311",
+          "#f43e49",
+          "#ee8188",
+          "#f0bdc0",
+          "#f9eced"
+        ],
+        "mode": "dark"
+      },
+      "degraded-dark": {
+        "role": "secondary",
+        "displayName": "Night Amber",
+        "canonical": "#fbbf24",
+        "tonalRamp": [
+          "#3d3010",
+          "#715713",
+          "#ac8110",
+          "#eead07",
+          "#f1c041",
+          "#eccf83",
+          "#efe1be",
+          "#f8f5ec"
+        ],
+        "mode": "dark"
+      },
+      "degraded-text-dark": {
+        "role": "secondary",
+        "displayName": "Night Amber Text",
+        "canonical": "#fcd06a",
+        "tonalRamp": [
+          "#3d2f10",
+          "#715513",
+          "#ac7d11",
+          "#eda807",
+          "#f0bc42",
+          "#eccc84",
+          "#efe0be",
+          "#f8f5ec"
+        ],
+        "mode": "dark"
+      },
+      "degraded-soft-dark": {
+        "role": "secondary",
+        "displayName": "Night Amber Wash",
+        "canonical": "rgba(251, 191, 36, 0.14)",
+        "tonalRamp": [
+          "#3d3010",
+          "#715713",
+          "#ac8110",
+          "#eead07",
+          "#f1c041",
+          "#eccf83",
+          "#efe1be",
+          "#f8f5ec"
+        ],
+        "mode": "dark"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict statement only, all-clear or outage."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Subpage titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Intro title, Live status, Past incidents (24px)."
+      },
+      "group-label": {
+        "displayName": "Group Label",
+        "purpose": "Service group names above rows."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Summary stats on subpages."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Intro lead and running text; tabular figures."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Row figures and service names."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, segmented options, links, date headings."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Units under figures."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "Uppercase state badges and Upptime tags only."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "sonar",
+        "value": "outline-offset 0 to 12px, fade to transparent, 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite",
+        "purpose": "Breathing ring on the verdict dot only, in the state colour; removed under prefers-reduced-motion."
+      },
+      {
+        "name": "segment-switch",
+        "value": "background 0.2s, color 0.2s",
+        "purpose": "Segmented control option state change."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width: 720px"
+      },
+      {
+        "name": "rail",
+        "value": "min-width: 1024px"
+      }
+    ],
+    "constraints": [
+      "Service group labels are bound to nth-child positions 1, 5 and 9 (closing rules on 4 and 8) of the `sites` order in .upptimerc.yml.",
+      "The all-clear text drawn by `article.up::after` must match `i18n.allSystemsOperational`.",
+      "The outage verdict is `i18n.activeIncidents`, Upptime's own heading restyled.",
+      "Sparklines are Upptime's graph PNGs used as a CSS mask, filled in the state colour.",
+      "The logo keeps a white tile in dark mode at the owner's request.",
+      "All design lives in .upptimerc.yml (status-website.css, links, logoUrl, favicon, i18n); Upptime's markup is fixed."
+    ]
+  },
+  "components": [
+    {
+      "name": "Verdict",
+      "kind": "custom",
+      "description": "The pinned all-clear statement under a breathing state dot.",
+      "html": "<div class=\"ds-verdict\"><span class=\"ds-verdict-dot\"></span><p class=\"ds-verdict-text\">All Zoorix systems are running.</p></div>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-verdict{background:var(--z-rail);padding:32px}.ds-verdict-dot{display:block;width:14px;height:14px;border-radius:50%;background:var(--z-up);outline:2px solid var(--z-up);margin:0 0 22px 2px;animation:ds-sonar 2.8s cubic-bezier(0.16,1,0.3,1) infinite}.ds-verdict-text{margin:0;color:var(--z-ink);font:700 clamp(40px,4.2vw,56px)/1.03 var(--z-display);letter-spacing:-0.035em;text-wrap:balance}@keyframes ds-sonar{0%{outline-offset:0;outline-color:var(--z-up)}70%,100%{outline-offset:12px;outline-color:transparent}}@media (prefers-reduced-motion:reduce){.ds-verdict-dot{animation:none;outline-color:transparent}}"
+    },
+    {
+      "name": "Outage Verdict",
+      "kind": "custom",
+      "description": "The verdict in an outage: red statement and an active incident card.",
+      "html": "<div class=\"ds-out\"><span class=\"ds-out-dot\"></span><h2 class=\"ds-out-h\">Some Zoorix systems have problems.</h2><div class=\"ds-card\"><h4>Zoorix Cross Sell is down</h4><div>Opened at 10:42</div><a href=\"#\">View incident #128</a></div></div>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-out{background:var(--z-rail);padding:32px;font-family:var(--z-body);color:var(--z-text)}.ds-out-dot{display:block;width:14px;height:14px;border-radius:50%;background:var(--z-down);margin:0 0 22px 2px}.ds-out-h{color:var(--z-down-text);font:700 clamp(40px,4.2vw,56px)/1.03 var(--z-display);letter-spacing:-0.035em;margin:0 0 24px}.ds-card{background:var(--z-down-soft);border:1px solid var(--z-down);border-radius:10px;padding:16px 18px}.ds-card h4{font-size:17px;margin:0 0 4px;color:var(--z-ink)}.ds-card div{font-size:14px}.ds-card a{display:inline-block;margin-top:10px;font-weight:700;color:var(--z-ink);text-decoration:underline;text-underline-offset:0.2em}.ds-card a:focus-visible{outline:2px solid var(--z-ink);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Period Segmented Control",
+      "kind": "chip",
+      "refersTo": "segment-control",
+      "description": "The 7 days / 30 days / 1 year / All switch; the one filled control.",
+      "html": "<div class=\"ds-seg\"><button class=\"ds-seg-o is-on\">7 days</button><button class=\"ds-seg-o\">30 days</button><button class=\"ds-seg-o\">1 year</button><button class=\"ds-seg-o\">All</button></div>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-seg{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--z-rule);border-radius:8px;background:var(--z-ground)}.ds-seg-o{border:0;background:none;padding:6px 14px;border-radius:5px;font:700 14px var(--z-body);color:var(--z-muted);cursor:pointer;transition:background .2s,color .2s}.ds-seg-o:hover{color:var(--z-ink)}.ds-seg-o.is-on{background:var(--z-control);color:var(--z-on-control)}.ds-seg-o:focus-visible{outline:2px solid var(--z-ink);outline-offset:2px}"
+    },
+    {
+      "name": "Service Row",
+      "kind": "card",
+      "refersTo": "service-row",
+      "description": "Ruled row: state dot, name, uptime, response, masked sparkline.",
+      "html": "<div class=\"ds-row\"><a href=\"#\" class=\"ds-row-n\">Storefront SDK</a><span class=\"ds-row-d\">99.98%<small>uptime</small></span><span class=\"ds-row-d\">84 ms<small>avg response</small></span><span class=\"ds-row-s\"></span></div><div class=\"ds-row is-down\"><a href=\"#\" class=\"ds-row-n\">Quick Add widget<em>Down</em></a><span class=\"ds-row-d\">97.10%<small>uptime</small></span><span class=\"ds-row-d\">412 ms<small>avg response</small></span><span class=\"ds-row-s\"></span></div>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-row{display:grid;grid-template-columns:minmax(0,1fr) 92px 112px 144px;column-gap:20px;align-items:center;padding:16px 12px;border-top:1px solid var(--z-rule);font-family:var(--z-body);color:var(--z-text);font-variant-numeric:tabular-nums}.ds-row:last-child{border-bottom:1px solid var(--z-rule)}.ds-row:hover{background:var(--z-rail)}.ds-row:has(a:focus-visible){outline:2px solid var(--z-ink);outline-offset:-2px;border-radius:6px}.ds-row-n{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--z-ink);text-decoration:none;outline:none}.ds-row-n:hover{text-decoration:underline}.ds-row-n::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--z-up);outline:4px solid var(--z-up-soft)}.ds-row-n em{font:normal 800 11px/1 var(--z-body);letter-spacing:.06em;text-transform:uppercase;color:var(--z-down-text);background:var(--z-down-soft);padding:4px 7px;border-radius:4px}.ds-row-d{text-align:right;font:700 16px/1.3 var(--z-body);color:var(--z-ink)}.ds-row-d small{display:block;font-size:12px;font-weight:600;color:var(--z-muted)}.ds-row-s{height:36px;background:linear-gradient(to top,var(--z-up-soft),var(--z-up));clip-path:polygon(0 70%,15% 55%,30% 65%,45% 40%,60% 60%,75% 35%,90% 50%,100% 45%,100% 100%,0 100%)}.ds-row.is-down .ds-row-n::before{background:var(--z-down);outline-color:var(--z-down-soft)}.ds-row.is-down .ds-row-s{background:linear-gradient(to top,var(--z-down-soft),var(--z-down))}"
+    },
+    {
+      "name": "State Badge",
+      "kind": "chip",
+      "refersTo": "badge-down",
+      "description": "Uppercase badge after a service name when down or degraded.",
+      "html": "<span class=\"ds-badge\">Down</span> <span class=\"ds-badge is-deg\">Degraded</span>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-badge{font:800 11px/1 var(--z-body);letter-spacing:.06em;text-transform:uppercase;color:var(--z-down-text);background:var(--z-down-soft);padding:4px 7px;border-radius:4px}.ds-badge.is-deg{color:var(--z-degraded-text);background:var(--z-degraded-soft)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "72px bar with the white-tiled mark and a navy underline on the current link.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-logo\" href=\"#\"><span class=\"ds-tile\"></span>Zoorix Status</a><ul><li><a href=\"#\" aria-current=\"page\">Status</a></li><li><a href=\"#\">Zoorix</a></li></ul></nav>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;padding:0 40px;background:var(--z-ground);border-bottom:1px solid var(--z-rule)}.ds-logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 18px var(--z-display);letter-spacing:-.02em;color:var(--z-ink)}.ds-tile{width:28px;height:28px;padding:4px;border-radius:6px;background:radial-gradient(circle,#131111 0 11px,#fff 12px);box-sizing:content-box}.ds-nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}.ds-nav ul a{display:block;padding:24px 0;font:700 15px var(--z-body);color:var(--z-text);text-decoration:none;border-bottom:2px solid transparent}.ds-nav ul a:hover{color:var(--z-ink)}.ds-nav ul a[aria-current]{color:var(--z-ink);border-bottom-color:var(--z-ink)}.ds-nav a:focus-visible{outline:2px solid var(--z-ink);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Past Incident Row",
+      "kind": "card",
+      "description": "Ruled history row with a hollow ring and a link that wakes on hover.",
+      "html": "<div class=\"ds-past\"><div><h4>Zoorix Sticky ATC webhooks is down</h4><div class=\"ds-past-m\">Resolved in 12 minutes</div></div><a href=\"#\">View incident #97</a></div>",
+      "css": ":root{--z-ground:#fff;--z-rail:#f6f8fb;--z-ink:#000a26;--z-text:#373d4e;--z-muted:#5d6478;--z-rule:#e3e6ee;--z-rule-strong:#c9cfdc;--z-control:#131111;--z-on-control:#fff;--z-up:#008060;--z-up-soft:#d5ede4;--z-down:#ef3742;--z-down-text:#c11f2c;--z-down-soft:#fde4e6;--z-degraded:#f5a524;--z-degraded-text:#9a5b00;--z-degraded-soft:#fdf0d9;--z-display:Ubuntu,\"Helvetica Neue\",sans-serif;--z-body:Mulish,\"Helvetica Neue\",sans-serif} .ds-past{display:flex;justify-content:space-between;gap:24px;padding:14px 12px;border-top:1px solid var(--z-rule);font-family:var(--z-body);color:var(--z-text)}.ds-past:hover{background:var(--z-rail)}.ds-past h4{display:flex;align-items:center;gap:12px;font-size:15px;margin:0 0 2px;color:var(--z-ink)}.ds-past h4::before{content:'';width:8px;height:8px;border-radius:50%;border:2px solid var(--z-rule-strong);box-sizing:border-box}.ds-past-m{font-size:14px;color:var(--z-muted);padding-left:20px}.ds-past a{font-size:14px;font-weight:700;color:var(--z-text);white-space:nowrap;text-decoration:none}.ds-past:hover a{color:var(--z-ink);text-decoration:underline}.ds-past a:focus-visible{outline:2px solid var(--z-ink);outline-offset:3px;border-radius:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pinned Verdict",
+    "overview": "The page exists to answer one question, \"is it Zoorix?\", and the system is built so that answer is the largest, calmest thing on screen. On desktop a cool left rail holds the intro and the verdict, a large Ubuntu statement under a breathing status dot, pinned while services and history scroll beside it on white. In an outage the same rail carries the active incident cards in red, and the statement changes colour. Everything else is quiet: hairline-ruled rows, navy ink, tabular figures, state colour used only where state is being reported.\n\nThe identity is borrowed whole from zoorix.com: Ubuntu 700 tracked tight for display, Mulish for reading, navy ink rather than black text, near-black controls, Shopify green for up. Dark mode follows the system setting and remaps the same token roles onto Zoorix navy; it is not a separate palette.\n\nThe system lives entirely in `.upptimerc.yml` (`status-website.css`, `links`, `logoUrl`, `favicon`, root `i18n`). Upptime's Svelte markup is fixed and regenerated by CI, so every rule is a `--z-*` custom property or a selector over Upptime's own elements, and several visual decisions are coupled to config order and wording (see Do's and Don'ts).",
+    "keyCharacteristics": [
+      "One verdict, pinned in a rail, at display size; everything else steps down to it.",
+      "Ruled rows, not cards, for the service list and incident history.",
+      "State colour (up, down, degraded) appears only on dots, sparklines, badges and outage surfaces.",
+      "Navy ink for headings and figures; near-black for the one interactive control.",
+      "Light and dark from one set of roles, switched by `prefers-color-scheme`."
+    ],
+    "rules": [
+      {
+        "name": "The State-Only Colour Rule",
+        "body": "Green, red and amber appear only where a service's state is being reported. Nothing decorative is ever tinted with a state colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text-Shade Rule",
+        "body": "Each state colour has a graphic shade and a text shade. Any state-coloured text (badges, outage verdict, tags) uses the `-text` shade, never the graphic one.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same-Roles Dark Rule",
+        "body": "Dark mode reassigns the existing `--z-*` roles inside one `prefers-color-scheme: dark` block. New tokens are added in both modes or not at all.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Display Rule",
+        "body": "Display size belongs to the verdict. No other element reaches above 36px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uppercase-Is-State Rule",
+        "body": "Uppercase tracked text is reserved for state badges (\"Down\", \"Degraded\", Upptime's tags). Headings and group labels stay sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shadow Rule",
+        "body": "Surfaces never cast shadows. Separation is a 1px hairline or a tonal wash.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Pulse Rule",
+        "body": "Only the verdict dot moves. Row dots and badges are static.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do express every new colour, font or measure as a `--z-*` custom property in `:root`, and give it a dark value in the `prefers-color-scheme: dark` block in the same edit.",
+      "Do keep the all-clear text drawn by `article.up::after` identical to `i18n.allSystemsOperational`; change both together.",
+      "Do keep the outage verdict as `i18n.activeIncidents`; it is Upptime's own heading, restyled.",
+      "Do update the service-group `nth-child` selectors (currently rows 1, 5 and 9, plus the closing rules on 4 and 8) whenever a monitor in `sites` is added, removed or reordered.",
+      "Do build sparklines by masking Upptime's graph PNG and filling it in the state colour; never show the raw PNG.",
+      "Do keep the logo on its white tile in both modes; this is a deliberate choice by the owner, not an oversight in dark mode.",
+      "Do use the `-text` shade for any state-coloured text and keep uppercase tracked type for state badges only.",
+      "Do keep the sonar pulse behind `prefers-reduced-motion: reduce`."
+    ],
+    "donts": [
+      "Don't add shadows; separation is hairlines and tonal washes.",
+      "Don't wrap service rows or past incidents in bordered cards; cards are for active incidents and subpage panels only.",
+      "Don't tint anything with green, red or amber that is not reporting a state.",
+      "Don't set any other element at display size; the verdict is the only one.",
+      "Don't hand-edit generated files (README, history, graphs, the built site); every design change goes through `.upptimerc.yml`."
+    ]
+  }
+}
