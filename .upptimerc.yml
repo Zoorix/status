@@ -6,8 +6,9 @@ user-agent: zoorix-status
 # rows by position: 1-4 Storefront widgets, 5-8 Zoorix apps, 9 Upstream.
 # Adding, removing or reordering a monitor means updating those nth-child selectors.
 sites:
-  - name: Storefront SDK
-    url: https://public.zoorix.com/sdk.min.js
+  # The script every store with the Zoorix Cross Sell embed loads.
+  - name: Cross Sell widget
+    url: https://admin.zoorix-bundle-kit.com/assets/components/zoorix-v3-on-store.es.js
   - name: Sticky Add-to-Cart bar
     url: https://satc-display-cloudflare.zoorix.com/core-bar.js
   - name: Quick Add widget
